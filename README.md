@@ -23,7 +23,7 @@ Il suit les buffs que **votre personnage lance lui-même** sur chaque membre du 
 
 ## Installation
 
-1. Téléchargez **[CoABuffTracker.zip](../../raw/main/CoABuffTracker.zip)** (fichier `CoABuffTracker.zip` à la racine du dépôt).
+1. Téléchargez **[CoABuffTracker.zip](https://github.com/rfstrez-star/Buff-Tracker-CoA/raw/main/CoABuffTracker.zip)** (fichier `CoABuffTracker.zip` à la racine du dépôt).
 2. Décompressez-le dans le dossier des addons du jeu, par exemple `D:\ascension\CoA\Jeu\Interface\AddOns\`.
 3. Vérifiez que vous obtenez exactement ceci :
    ```
