@@ -1,0 +1,10 @@
+## Interface: 30300
+## Title: CoA Buff Tracker by |cff35d0a5Strez|r
+## Notes: Suit les buffs des membres du groupe/raid et de vos personnages, et permet de les rafraichir en un clic.
+## Author: Fred
+## Version: 1.6.0
+## SavedVariables: CoABuffTrackerDB
+## SavedVariablesPerCharacter: CoABuffTrackerCharDB
+
+Strez.lua
+Core.lua

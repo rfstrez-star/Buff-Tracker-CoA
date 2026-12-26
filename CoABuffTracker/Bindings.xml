@@ -1,0 +1,7 @@
+<Bindings>
+	<Binding name="CLICK CoABuffTrackerNextButton:LeftButton" header="COABUFFTRACKER">
+	</Binding>
+	<Binding name="COABUFFTRACKER_TOGGLE">
+		CoABuffTracker_Toggle()
+	</Binding>
+</Bindings>
