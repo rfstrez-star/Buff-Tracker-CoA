@@ -18,7 +18,7 @@ COABT_CATEGORIES = {
 		{ 706589, 680300, class = "Knight of Xoroth" }, -- Mark of Korth'azz
 		{ 578126, 578130, class = "Reaper" },           -- Rite of Power
 	} },
-	{ key = "AGI", label = "Agilite", pairs = {
+	{ key = "AGI", label = "Agilité", pairs = {
 		{ 300857, nil,    class = "Barbarian" },        -- Brutal Shout
 		{ 800212, 680308, class = "Felsworn" },         -- Illidari Intuition
 		{ 561237, 561241, class = "Runemaster" },       -- Etching of the Dextrous
@@ -26,13 +26,13 @@ COABT_CATEGORIES = {
 		{ 803177, 680312, class = "Venomancer" },       -- Spider Pheromones
 		{ 706741, 680303, class = "Witch Hunter", extra = { 707679, 707680, 707681, 707682, 707683 } }, -- Inquisitor's Edict
 	} },
-	{ key = "ALL", label = "Toutes les caracteristiques %", pairs = {
+	{ key = "ALL", label = "Toutes les caractéristiques %", pairs = {
 		{ 561386, 561387, class = "Cultist" },          -- Whispers of N'Zoth
 		{ 561236, 561242, class = "Runemaster" },       -- Etching of the Leylines
 		{ 572552, 572553, class = "Sun Cleric" },       -- Devotion of Emperors
 		{ 572629, 572630, class = "Templar" },          -- Gift of Fervor
 	} },
-	{ key = "ARM", label = "Armure + caracteristiques", pairs = {
+	{ key = "ARM", label = "Armure + caractéristiques", pairs = {
 		{ 523478, nil,    class = "Felsworn" },         -- Man'ari Intuition
 		{ 570752, 570756, class = "Primalist" },        -- Earthen Endurance
 		{ 523489, 523513, class = "Ranger" },           -- Footpad's Adaptation
@@ -59,7 +59,7 @@ COABT_CATEGORIES = {
 		{ 801523, 680307, class = "Chronomancer", extra = { 802830, 802831, 802832, 802833, 802834 } }, -- Chromie's Wisdom
 		{ 560294, 680872, class = "Witch Doctor" },     -- Spirit Wuju
 	} },
-	{ key = "MANA", label = "Regeneration de mana", pairs = {
+	{ key = "MANA", label = "Régénération de mana", pairs = {
 		{ 560289, 680289, class = "Cultist", extra = { 560290, 560291, 560292, 560293, 800194 } }, -- Void Blessing
 		{ 561389, 561392, class = "Cultist" },          -- Whispers of Y'shaarj
 		{ 572810, 572817, class = "Primalist" },        -- Grove Instinct
@@ -68,7 +68,7 @@ COABT_CATEGORIES = {
 		{ 800852, 681160, class = "Sun Cleric" },       -- Devotion of Grace
 		{ 803658, 803665, class = "Tinker" },           -- Mana Module
 	} },
-	{ key = "COST", label = "Cout des sorts reduit", pairs = {
+	{ key = "COST", label = "Coût des sorts réduit", pairs = {
 		{ nil,    803731, class = "Knight of Xoroth" }, -- Greater Mark of Zeliek
 		{ 560295, 561243, class = "Runemaster" },       -- Etching of the Magi
 		{ 578344, 800195, class = "Witch Doctor" },     -- Resourceful Wuju
@@ -85,7 +85,7 @@ local ADDON = "CoABuffTracker"
 
 BINDING_HEADER_COABUFFTRACKER = "CoA Buff Tracker"
 _G["BINDING_NAME_CLICK CoABuffTrackerNextButton:LeftButton"] = "Lancer le prochain buff"
-BINDING_NAME_COABUFFTRACKER_TOGGLE = "Afficher / cacher la fenetre"
+BINDING_NAME_COABUFFTRACKER_TOGGLE = "Afficher / cacher la fenêtre"
 
 local MAX_ROWS = 40
 local MAX_COLS = 20
@@ -476,16 +476,16 @@ local function CreateMainFrame()
 	frame.empty.text = frame.empty:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
 	frame.empty.text:SetPoint("TOPLEFT", frame.empty, "TOPLEFT", 0, 0)
 	frame.empty.text:SetJustifyH("LEFT")
-	frame.empty.text:SetText("|cff35d0a5> Choisir mes buffs a suivre|r\n|cffa9b8c4(premiere selection)|r")
+	frame.empty.text:SetText("|cff35d0a5> Choisir mes buffs à suivre|r\n|cffa9b8c4(première sélection)|r")
 	frame.empty:SetScript("OnClick", function() CoABuffTracker_ToggleConfig() end)
 	frame.empty:SetScript("OnEnter", function(self)
-		self.text:SetText("|cffffffff> Choisir mes buffs a suivre|r\n|cffa9b8c4(premiere selection)|r")
+		self.text:SetText("|cffffffff> Choisir mes buffs à suivre|r\n|cffa9b8c4(première sélection)|r")
 		GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
 		GameTooltip:AddLine("Ouvre la configuration pour choisir vos buffs")
 		GameTooltip:Show()
 	end)
 	frame.empty:SetScript("OnLeave", function(self)
-		self.text:SetText("|cff35d0a5> Choisir mes buffs a suivre|r\n|cffa9b8c4(premiere selection)|r")
+		self.text:SetText("|cff35d0a5> Choisir mes buffs à suivre|r\n|cffa9b8c4(première sélection)|r")
 		GameTooltip:Hide()
 	end)
 
@@ -755,7 +755,7 @@ local MODE_SHORT = {
 local function ApplyChanges()
 	if InCombatLockdown() then
 		layoutDirty = true
-		Print("Changement applique a la fin du combat.")
+		Print("Changement appliqué à la fin du combat.")
 	else
 		Layout()
 		Refresh()
@@ -772,8 +772,8 @@ local CONTEXTS = {
 	{ key = "none",  label = "Monde" },
 	{ key = "party", label = "Donjon" },
 	{ key = "raid",  label = "Raid" },
-	{ key = "pvp",   label = "Champ de bataille" },
-	{ key = "arena", label = "Arene" },
+	{ key = "pvp",   label = "Ch. de bataille" },
+	{ key = "arena", label = "Arène" },
 }
 
 local menuFrame = CreateFrame("Frame", "CoABuffTrackerMenu", UIParent, "UIDropDownMenuTemplate")
@@ -810,12 +810,12 @@ local function CreateProfile(name, copyFrom)
 	name = Trim(name or "")
 	if name == "" then return end
 	if charDB.profiles[name] then
-		Print("Le profil '" .. name .. "' existe deja.")
+		Print("Le profil '" .. name .. "' existe déjà.")
 		return
 	end
 	local src = copyFrom and charDB.profiles[copyFrom]
 	charDB.profiles[name] = src and CopyProfile(src) or { custom = {}, hiddenCats = {}, mode = "mine", chosen = false }
-	Print("Profil cree : " .. name)
+	Print("Profil créé : " .. name)
 	SetProfile(name, true)
 	ApplyChanges()
 end
@@ -833,7 +833,7 @@ local function DeleteProfile(name)
 	for k, v in pairs(charDB.autoProfile) do
 		if v == name then charDB.autoProfile[k] = charDB.profile end
 	end
-	Print("Profil supprime : " .. name)
+	Print("Profil supprimé : " .. name)
 	ApplyChanges()
 end
 
@@ -916,7 +916,7 @@ end
 local function AddCustom(entry)
 	if not entry or not entry.names or not entry.names[1] then return end
 	if HasCustom(entry.names[1]) then
-		Print("Deja suivi : " .. entry.names[1])
+		Print("Déjà suivi : " .. entry.names[1])
 		return
 	end
 	if #P().custom >= MAX_CUSTOM then
@@ -924,18 +924,18 @@ local function AddCustom(entry)
 		return
 	end
 	if not BuildCustomColumn(entry).cast then
-		Print("|cffffaa00Ignore :|r " .. entry.names[1] .. " n'est pas un sort de ce personnage.")
+		Print("|cffffaa00Ignoré :|r " .. entry.names[1] .. " n'est pas un sort de ce personnage.")
 		return
 	end
 	table.insert(P().custom, entry)
-	Print("Ajoute : " .. entry.names[1])
+	Print("Ajouté : " .. entry.names[1])
 	ApplyChanges()
 end
 
 local function RemoveCustom(index)
 	local e = table.remove(P().custom, index)
 	if e then
-		Print("Retire : " .. e.names[1])
+		Print("Retiré : " .. e.names[1])
 		ApplyChanges()
 	end
 end
@@ -1040,7 +1040,7 @@ local function CreateListRow(i)
 		GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
 		GameTooltip:AddLine(FrListe(e.names))
 		if e.item then GameTooltip:AddLine("Objet : " .. Fr(e.item, "objet"), 0.8, 0.8, 0.8) end
-		GameTooltip:AddLine("Glisser vers la corbeille (ou hors de la fenetre) pour retirer", 0.7, 0.7, 0.7)
+		GameTooltip:AddLine("Glisser vers la corbeille (ou hors de la fenêtre) pour retirer", 0.7, 0.7, 0.7)
 		GameTooltip:Show()
 	end)
 	r:SetScript("OnLeave", function() GameTooltip:Hide() end)
@@ -1175,7 +1175,7 @@ local function CreateConfig()
 	end
 
 	-- 1. Categories de buffs de classe
-	Header("Vos buffs de classe (les autres sont grises)", -142)
+	Header("Vos buffs de classe (les autres sont grisés)", -142)
 	config.cats = {}
 	for i, cat in ipairs(COABT_CATEGORIES) do
 		local cb = CreateFrame("CheckButton", "CoABuffTrackerCat" .. i, config, "UICheckButtonTemplate")
@@ -1215,7 +1215,7 @@ local function CreateConfig()
 	config.mode = mode
 
 	-- 2. Buffs perso : zone de depot + corbeille + liste
-	Header("Buffs perso (glisser-deposer)", -304)
+	Header("Buffs perso (glisser-déposer)", -304)
 
 	local drop = CreateFrame("Button", nil, config)
 	drop:SetWidth(CFG_W - 28 - 84)
@@ -1252,7 +1252,7 @@ local function CreateConfig()
 	config.listEmpty:SetText("Aucun buff perso.")
 
 	-- 3. Buffs actuellement actifs (vous et votre cible)
-	Header("Vos buffs actifs lancables (clic ou glisser)", -484)
+	Header("Vos buffs actifs lançables (clic ou glisser)", -484)
 	local lp = config:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
 	lp:SetPoint("TOPLEFT", config, "TOPLEFT", 14, -506)
 	lp:SetText("Vous")
@@ -1476,7 +1476,7 @@ local function CreateMinimapButton()
 		GameTooltip:AddLine("CoA Buff Tracker" .. StrezStyle.signature, 1, 1, 1)
 		GameTooltip:AddLine("Clic gauche : configuration", 1, 1, 1)
 		GameTooltip:AddLine("Clic droit : afficher / cacher le suivi", 1, 1, 1)
-		GameTooltip:AddLine("Glisser : deplacer ce bouton", 0.7, 0.7, 0.7)
+		GameTooltip:AddLine("Glisser : déplacer ce bouton", 0.7, 0.7, 0.7)
 		GameTooltip:Show()
 	end)
 	b:SetScript("OnLeave", function() GameTooltip:Hide() end)
@@ -1495,7 +1495,7 @@ local MODE_TEXT = {
 
 local function ListBuffs()
 	Print("Mode : " .. (MODE_TEXT[P().mode] or P().mode))
-	if #columns == 0 then Print("Aucune colonne affichee.") end
+	if #columns == 0 then Print("Aucune colonne affichée.") end
 	for _, col in ipairs(columns) do
 		local castTxt = col.cast and ("|cff33ff33" .. col.cast .. "|r") or "|cff888888suivi seulement|r"
 		Print(string.format("  %s%s : %s", col.custom and "[perso] " or "", col.label, castTxt))
@@ -1525,27 +1525,27 @@ local function ShowAlts()
 				status = "|cff33ff33actif|r"
 			else
 				local left = b.remaining - (now - snap.time)
-				status = (left > 0) and ("|cff33ff33" .. FormatTime(left) .. "|r") or "|cffff4444expire|r"
+				status = (left > 0) and ("|cff33ff33" .. FormatTime(left) .. "|r") or "|cffff4444expiré|r"
 			end
 			Print("    " .. b.name .. " : " .. status)
 		end
 	end
-	if not any then Print("Aucun personnage enregistre pour l'instant.") end
+	if not any then Print("Aucun personnage enregistré pour l'instant.") end
 end
 
 local function Help()
 	Print("Commandes (/cbt ou /coabuff) :")
-	Print("  /cbt config  - fenetre de configuration (aussi via le bouton minimap)")
+	Print("  /cbt config  - fenêtre de configuration (aussi via le bouton minimap)")
 	Print("  /cbt minimap  - afficher / cacher le bouton minimap")
 	Print("  /cbt profil [nom | new <nom> | copy <nom> | delete <nom> | auto]  - profils de buffs")
-	Print("  /cbt list  - colonnes suivies et sort lance par chacune")
+	Print("  /cbt list  - colonnes suivies et sort lancé par chacune")
 	Print("  /cbt mode mine|none  - afficher vos buffs de classe ou seulement vos buffs perso")
 	Print("  /cbt add <sort>[;<variante>]  - ajouter un buff perso (Maj+clic sur un sort du grimoire marche)")
 	Print("  /cbt remove <n>  - retirer le buff perso n")
 	Print("  /cbt seuil <secondes>  - alerte quand il reste moins (actuel : " .. charDB.threshold .. ")")
 	Print("  /cbt solo  - suivre seulement vous / tout le groupe")
 	Print("  /cbt next  - infos sur le prochain buff (macro : /click CoABuffTrackerNextButton)")
-	Print("  /cbt alts  - etat des buffs de vos autres personnages")
+	Print("  /cbt alts  - état des buffs de vos autres personnages")
 	Print("  /cbt lock | scale <0.5-2.5> | show  (ou glisser le coin bas-droit)")
 	Print("Clic sur une case = buff simple, Maj+clic = version Greater.")
 end
@@ -1565,7 +1565,7 @@ local function OnSlash(msg)
 		end
 		if #names == 0 then return end
 		table.insert(P().custom, { names = names })
-		Print("Ajoute : " .. table.concat(names, " / "))
+		Print("Ajouté : " .. table.concat(names, " / "))
 		if not GetSpellInfo(names[1]) then
 			Print("|cffffaa00Attention :|r '" .. names[1] .. "' n'est pas dans votre grimoire : suivi seulement.")
 		end
@@ -1573,9 +1573,9 @@ local function OnSlash(msg)
 		local n = tonumber(rest)
 		if n and P().custom[n] then
 			local e = table.remove(P().custom, n)
-			Print("Retire : " .. e.names[1])
+			Print("Retiré : " .. e.names[1])
 		else
-			Print("Numero invalide. Voir /cbt list")
+			Print("Numéro invalide. Voir /cbt list")
 		end
 	elseif cmd == "mode" then
 		rest = rest:lower()
@@ -1591,7 +1591,7 @@ local function OnSlash(msg)
 		return
 	elseif cmd == "clear" then
 		wipe(P().custom)
-		Print("Buffs perso retires.")
+		Print("Buffs perso retirés.")
 	elseif cmd == "seuil" or cmd == "threshold" then
 		local n = tonumber(rest)
 		if n and n >= 0 then
@@ -1606,7 +1606,7 @@ local function OnSlash(msg)
 		Print(charDB.selfOnly and "Mode solo : vous seulement." or "Mode groupe : tous les membres.")
 	elseif cmd == "next" or cmd == "suivant" then
 		Print("Macro : /click CoABuffTrackerNextButton (ou Touches > CoA Buff Tracker).")
-		Print(nextButton.target and ("Prochain : " .. nextButton.target) or "Rien a rafraichir.")
+		Print(nextButton.target and ("Prochain : " .. nextButton.target) or "Rien à rafraîchir.")
 		return
 	elseif cmd == "alts" or cmd == "persos" then
 		SnapshotSelf()
@@ -1615,7 +1615,7 @@ local function OnSlash(msg)
 	elseif cmd == "lock" then
 		charDB.locked = not charDB.locked
 		if charDB.locked then frame.grip:Hide() else frame.grip:Show() end
-		Print(charDB.locked and "Fenetre verrouillee." or "Fenetre deverrouillee.")
+		Print(charDB.locked and "Fenêtre verrouillée." or "Fenêtre déverrouillée.")
 		return
 	elseif cmd == "scale" then
 		local n = tonumber(rest)
@@ -1662,7 +1662,7 @@ local function OnSlash(msg)
 	end
 
 	if InCombatLockdown() then
-		Print("Changement applique a la fin du combat.")
+		Print("Changement appliqué à la fin du combat.")
 		layoutDirty = true
 		return
 	end
@@ -1698,7 +1698,7 @@ events:SetScript("OnEvent", function(self, event, arg1)
 		InitDB()
 		CreateMainFrame()
 		CreateMinimapButton()
-		Print("charge. Tapez /cbt pour l'aide.")
+		Print("chargé. Tapez /cbt pour l'aide.")
 	elseif event == "PLAYER_LOGOUT" then
 		SnapshotSelf()
 	elseif event == "ZONE_CHANGED_NEW_AREA" then
